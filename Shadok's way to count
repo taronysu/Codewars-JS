@@ -1,0 +1,13 @@
+https://www.codewars.com/kata/6b00d45ad1103df1762bded3/train/javascript
+
+function shadok(n) {
+const syllables = ["GA", "BU", "ZO", "MEU"];
+    let result = '';
+
+    while (n > 0) {
+        result = syllables[n % 4] + result;
+        n = Math.floor(n / 4);
+    }
+
+    return result || syllables[0];
+}
