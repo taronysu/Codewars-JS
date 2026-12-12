@@ -1,0 +1,19 @@
+https://www.codewars.com/kata/5b5736abf1d553f844000050/train/javascript
+
+function possiblePositions(position) {
+const x = position.charCodeAt(0) - 'a'.charCodeAt(0);
+    const y = parseInt(position[1]) - 1;
+    const moves = [
+        [x + 1, y + 2], [x + 1, y - 2], [x - 1, y + 2], [x - 1, y - 2],
+        [x + 2, y + 1], [x + 2, y - 1], [x - 2, y + 1], [x - 2, y - 1]
+    ];
+    
+    const validMoves = [];
+    for (const [mx, my] of moves) {
+        if (mx >= 0 && mx < 8 && my >= 0 && my < 8) {
+            validMoves.push(`${String.fromCharCode(mx + 'a'.charCodeAt(0))}${my + 1}`);
+        }
+    }
+    
+    return validMoves.sort();
+}
