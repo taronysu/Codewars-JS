@@ -1,0 +1,15 @@
+https://www.codewars.com/kata/57b6f5aadb5b3d0ae3000611/train/javascript
+
+function getLengthOfMissingArray(arrays) {
+  if (!arrays || arrays.some(arr => arr === null || arr.length === 0)) {
+        return 0;
+    }
+
+    const lengths = arrays.map(arr => arr.length).sort((a, b) => a - b);
+    for (let i = lengths[0]; i < lengths[lengths.length - 1]; i++) {
+        if (!lengths.includes(i)) {
+            return i;
+        }
+    }
+    return 0;
+    }
