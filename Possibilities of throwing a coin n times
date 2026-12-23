@@ -1,0 +1,12 @@
+https://www.codewars.com/kata/5ad6266b673f2f067b000004/train/javascript
+
+function coin(n) {
+ if (n === 0) {
+        return [];
+    }
+    if (n === 1) {
+        return ['H', 'T'];
+    } else {
+        return coin(n - 1).map(p => 'H' + p).concat(coin(n - 1).map(p => 'T' + p));
+    }
+}
