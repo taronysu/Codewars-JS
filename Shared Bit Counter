@@ -1,0 +1,13 @@
+https://www.codewars.com/kata/58a5aeb893b79949eb0000f1/train/javascript
+
+function sharedBits(a, b) {
+let count = 0;
+    let bitwiseAnd = a & b;
+
+    while (bitwiseAnd > 0) {
+        count += bitwiseAnd & 1;
+        bitwiseAnd >>= 1;
+    }
+
+    return count >= 2;
+}
